@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Ismail Butt | Aspiring AI/ML Engineer</title>
+<meta name="description" content="Portfolio of Muhammad Ismail Butt: Python, data pipelines and machine learning projects.">
+
+<!-- Link preview (LinkedIn, WhatsApp, X) -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mismailbutt.github.io/">
+<meta property="og:title" content="Muhammad Ismail Butt | Aspiring AI/ML Engineer">
+<meta property="og:description" content="Python, data pipelines and machine learning projects.">
+<meta property="og:image" content="https://mismailbutt.github.io/assets/profile.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Muhammad Ismail Butt | Aspiring AI/ML Engineer">
+<meta name="twitter:description" content="Python, data pipelines and machine learning projects.">
+<meta name="twitter:image" content="https://mismailbutt.github.io/assets/profile.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+:root{--bg:#0a1122;--panel:#111b33;--line:#243456;--text:#e8eefc;--muted:#a3b1d1;--blue:#4d8dff;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(900px 500px at 80% -10%,#16306b 0,transparent 70%),var(--bg);min-height:100vh;color:var(--text);font:1.08rem/1.65 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.2}
+h2{font-size:1.8rem;margin-bottom:1.2rem}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+header,main,footer{max-width:960px;margin:auto;padding:1.2rem}
+nav{display:flex;flex-wrap:wrap;gap:.3rem;border-bottom:1px solid var(--line);padding-bottom:.6rem}
+nav a{text-decoration:none;color:var(--muted);padding:.4rem .9rem;border-radius:6px;transition:.2s}
+nav a:hover{color:var(--text)}
+nav a[aria-current]{background:var(--blue);color:#06102a;font-weight:600}
+section{display:none;padding:2.5rem 0}
+section.active{display:block;animation:in .45s ease}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+.hero{display:flex;gap:3rem;align-items:center;justify-content:space-between}
+.hero h1{font-size:clamp(2.1rem,6vw,3.4rem);margin-bottom:.6rem}
+.headline{color:var(--muted);font-size:1.25rem}
+.typing{color:var(--blue);font-weight:600;min-height:1.8em;margin:.8rem 0 1.4rem}
+.typing::after{content:"|";animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.photo{flex:none;width:230px;height:230px;border-radius:50%;border:4px solid var(--blue);box-shadow:0 0 50px #4d8dff55;display:grid;place-items:center;overflow:hidden;font:700 3rem Sora,sans-serif;background:var(--panel);position:relative}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:.55rem 1.1rem;border:1px solid var(--blue);border-radius:6px;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 18px #4d8dff44}
+.btn.main{background:var(--blue);color:#06102a}
+[hidden]{display:none!important}
+p+p{margin-top:1rem}
+.text{max-width:68ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:1.4rem;display:flex;flex-direction:column;gap:.8rem;transition:.25s}
+.card:hover{border-color:var(--blue);transform:translateY(-4px)}
+.card .actions{margin-top:auto}
+.note{color:var(--muted);font-size:.95rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none}
+.tags li{border:1px solid var(--line);border-radius:99px;padding:.15rem .75rem;font-size:.95rem}
+footer{color:var(--muted);font-size:.95rem;border-top:1px solid var(--line)}
+@media(max-width:700px){.hero{flex-direction:column-reverse;text-align:center;gap:1.8rem}.hero .actions{justify-content:center}.photo{width:180px;height:180px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav aria-label="Sections">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section id="home">
+    <div class="hero">
+      <div>
+        <h1>Muhammad Ismail Butt</h1>
+        <p class="headline">Aspiring AI/ML Engineer | Python, Data Pipelines and Machine Learning</p>
+        <p class="typing" id="typing"></p>
+        <div class="actions">
+          <a class="btn main" href="#projects">View projects</a>
+          <a class="btn" id="resume" href="assets/resume.pdf" download hidden>Download resume</a>
+        </div>
+      </div>
+      <div class="photo">MIB<img src="assets/profile.png" alt="Muhammad Ismail Butt" onerror="this.remove()"></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About me</h2>
+    <div class="text">
+      <p>I am a third-semester BS Artificial Intelligence student at the University of Engineering and Technology (UET) Lahore. I enjoy turning data into useful applications, from collecting and cleaning it to building machine learning models and putting them online.</p>
+      <p>I am continuing to strengthen my skills in Python, machine learning and software development by building real projects.</p>
+      <p class="note">Lahore, Pakistan</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="grid">
+      <div class="card"><h3>Languages</h3><ul class="tags"><li>Python</li><li>C++</li></ul></div>
+      <div class="card"><h3>Data and machine learning</h3><ul class="tags"><li>NumPy</li><li>pandas</li><li>scikit-learn</li><li>PyTorch</li></ul></div>
+      <div class="card"><h3>Validation and tools</h3><ul class="tags"><li>Pydantic</li><li>Git</li><li>GitHub</li></ul></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Pakistan Weather and Air Quality: ETL + EDA Pipeline</h3>
+        <p>Analysis of hourly data from five Pakistani cities (2024–2025), with a dashboard for trends, city comparison, weather vs air quality and data quality checks.</p>
+        <ul class="tags"><li>Python</li><li>pandas</li><li>Pydantic</li><li>Open-Meteo API</li><li>Vercel</li></ul>
+        <p class="note">University project for the Programming for AI course.</p>
+        <div class="actions">
+          <a class="btn main" href="https://pakistan-weather-etl-eda-zr8f.vercel.app/" target="_blank" rel="noopener">Live demo</a>
+          <a class="btn" href="https://github.com/mismailbutt/pakistan-weather-etl-eda" target="_blank" rel="noopener">GitHub repository</a>
+        </div>
+      </article>
+      <article class="card">
+        <h3>Maternal Health Risk Checker</h3>
+        <p>A machine learning screening tool that estimates maternal health risk from age, blood pressure, blood sugar, body temperature and heart rate. It does not replace a doctor.</p>
+        <ul class="tags"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>joblib</li><li>Vercel</li></ul>
+        <p class="note">University project for the Programming for AI course.</p>
+        <div class="actions">
+          <a class="btn main" href="https://maternal-health-risk-prediction.vercel.app/" target="_blank" rel="noopener">Live demo</a>
+          <a class="btn" href="https://github.com/mismailbutt/maternal-health-risk-prediction" target="_blank" rel="noopener">GitHub repository</a>
+        </div>
+      </article>
+      <!-- To add a third project: copy one <article> ... </article> block and paste it here -->
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p class="text" style="margin-bottom:1.4rem">I am open to learning opportunities and happy to talk about my projects.</p>
+    <div class="actions">
+      <a class="btn main" id="email" hidden>Email me</a>
+      <a class="btn" id="linkedin" target="_blank" rel="noopener" hidden>LinkedIn</a>
+      <a class="btn" href="https://github.com/mismailbutt" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 Muhammad Ismail Butt</footer>
+
+<script>
+// ===== FILL THESE TWO (type between the quotes) =====
+const EMAIL = "";     // example: "ismailbuttuet@gmail.com"
+const LINKEDIN = "";  // example: "https://www.linkedin.com/in/mismailbutt"
+// ====================================================
+
+const $ = id => document.getElementById(id);
+if (EMAIL) { $("email").href = "mailto:" + EMAIL; $("email").hidden = false; }
+if (LINKEDIN) { $("linkedin").href = LINKEDIN; $("linkedin").hidden = false; }
+
+// Resume button appears only after assets/resume.pdf is uploaded
+fetch("assets/resume.pdf", { method: "HEAD" })
+  .then(r => { if (r.ok) $("resume").hidden = false; })
+  .catch(() => {});
+
+// Tabs
+const sections = [...document.querySelectorAll("section")];
+const links = [...document.querySelectorAll("nav a")];
+function showTab() {
+  const id = sections.some(s => "#" + s.id === location.hash) ? location.hash.slice(1) : "home";
+  sections.forEach(s => s.classList.toggle("active", s.id === id));
+  links.forEach(a => a.hash === "#" + id ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  window.scrollTo(0, 0);
+}
+addEventListener("hashchange", showTab);
+showTab();
+
+// Typing animation
+const phrases = ["BS Artificial Intelligence Student", "Exploring Machine Learning", "Learning by Building"];
+if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  $("typing").textContent = phrases[0];
+} else {
+  let p = 0, n = 0, step = 1;
+  (function type() {
+    n += step;
+    $("typing").textContent = phrases[p].slice(0, n);
+    let wait = step > 0 ? 70 : 35;
+    if (n === phrases[p].length) { step = -1; wait = 1500; }
+    else if (n === 0) { step = 1; p = (p + 1) % phrases.length; }
+    setTimeout(type, wait);
+  })();
+}
+</script>
+</body>
+</html>
