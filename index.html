@@ -68,6 +68,15 @@ html{background:var(--bg)}
 body{background:radial-gradient(700px 500px at 0 35%,#10394855,transparent),radial-gradient(800px 600px at 100% 0,#2c1b4d77,transparent),var(--bg);background-attachment:fixed}
 .photo{box-shadow:0 0 60px #3fd0ee33,0 0 100px #c274f033}
 .btn:hover{box-shadow:0 6px 18px #3fd0ee33}
+/* ===== SCROLL LAYOUT ===== */
+html{scroll-behavior:smooth}
+header{position:sticky;top:0;z-index:5;background:#0c0e16ee;padding-bottom:0}
+section,section.active{display:block;animation:none;scroll-margin-top:90px;padding:3.5rem 0}
+#home{min-height:75vh;display:flex;flex-direction:column;justify-content:center}
+.hero h1{white-space:nowrap;font-size:clamp(1.35rem,6vw,2.6rem)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}
+.reveal.show{opacity:1;transform:none}
+@media(max-width:880px){.hero{flex-direction:column-reverse;text-align:center;gap:1.8rem}.hero .actions{justify-content:center}}
 </style>
 </head>
 <body>
@@ -89,10 +98,10 @@ body{background:radial-gradient(700px 500px at 0 35%,#10394855,transparent),radi
     <div class="hero">
       <div>
         <h1>Muhammad Ismail Butt</h1>
-        <p class="headline">Aspiring AI/ML Engineer | Python, Data Pipelines and Machine Learning</p>
+        <p class="headline">Seeking an AI/ML Internship | Machine Learning, Python and Data Pipelines</p>
         <p class="typing" id="typing"></p>
         <div class="actions">
-          <a class="btn main" href="#projects">View projects</a>
+          <a class="btn main" href="#contact">Contact me</a>
           <a class="btn" id="resume" href="resume.pdf" download hidden>Download resume</a>
         </div>
       </div>
@@ -151,7 +160,7 @@ body{background:radial-gradient(700px 500px at 0 35%,#10394855,transparent),radi
   <!-- ===== CONTACT TAB: buttons ===== -->
   <section id="contact">
     <h2>Contact</h2>
-    <p class="text" style="margin-bottom:1.4rem">I am open to learning opportunities and happy to talk about my projects.</p>
+    <p class="text" style="margin-bottom:1.4rem">I am looking for an AI/ML internship where I can contribute to real products and grow as an engineer. Let’s talk.</p>
     <div class="actions">
       <a class="btn main" id="email" hidden>Email me</a>
       <a class="btn" id="linkedin" target="_blank" rel="noopener" hidden>LinkedIn</a>
@@ -179,20 +188,26 @@ fetch("resume.pdf", { method: "HEAD" })
   .then(r => { if (r.ok) $("resume").hidden = false; })
   .catch(() => {});
 
-// Tabs
+// Scrolling: highlight the current tab and fade sections in
 const sections = [...document.querySelectorAll("section")];
 const links = [...document.querySelectorAll("nav a")];
-function showTab() {
-  const id = sections.some(s => "#" + s.id === location.hash) ? location.hash.slice(1) : "home";
-  sections.forEach(s => s.classList.toggle("active", s.id === id));
+function markTab() {
+  let id = "home";
+  sections.forEach(s => { if (s.getBoundingClientRect().top < innerHeight * 0.4) id = s.id; });
+  if (innerHeight + scrollY >= document.body.scrollHeight - 5) id = "contact";
   links.forEach(a => a.hash === "#" + id ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
-  window.scrollTo(0, 0);
 }
-addEventListener("hashchange", showTab);
-showTab();
+addEventListener("scroll", markTab, { passive: true });
+markTab();
+if ("IntersectionObserver" in window) {
+  const watch = new IntersectionObserver(list => list.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add("show"); watch.unobserve(e.target); }
+  }), { threshold: 0.1 });
+  sections.forEach(s => { s.classList.add("reveal"); watch.observe(s); });
+}
 
 // Typing animation
-const phrases = ["BS Artificial Intelligence Student", "Exploring Machine Learning", "Learning by Building"];
+const phrases = ["I build machine learning applications", "I turn raw data into clear insights", "I deploy projects as live web apps", "Ready to learn and contribute as an AI/ML intern"];
 if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
   $("typing").textContent = phrases[0];
 } else {
