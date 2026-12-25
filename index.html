@@ -1,484 +1,211 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Muhammad Ismail Butt | AI &amp; Machine Learning Developer</title>
-  <meta name="description" content="Portfolio of Muhammad Ismail Butt — BS Artificial Intelligence student at UET Lahore building data pipelines, machine learning web apps, and NLP security models." />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Ismail Butt | Aspiring AI/ML Engineer</title>
+<meta name="description" content="Portfolio of Muhammad Ismail Butt: Python, data pipelines and machine learning projects.">
 
-  <!-- Open Graph & Twitter Card Meta Tags -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://mismailbutt.github.io/" />
-  <meta property="og:title" content="Muhammad Ismail Butt | AI & Machine Learning Developer" />
-  <meta property="og:description" content="BS Artificial Intelligence student at UET Lahore building Python data pipelines, ML web apps, and AI security models." />
-  <meta property="og:image" content="https://github.io" />
+<!-- Link preview (LinkedIn, WhatsApp, X) -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mismailbutt.github.io/">
+<meta property="og:title" content="Muhammad Ismail Butt | Aspiring AI/ML Engineer">
+<meta property="og:description" content="Python, data pipelines and machine learning projects.">
+<meta property="og:image" content="https://mismailbutt.github.io/assets/profile.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Muhammad Ismail Butt | Aspiring AI/ML Engineer">
+<meta name="twitter:description" content="Python, data pipelines and machine learning projects.">
+<meta name="twitter:image" content="https://mismailbutt.github.io/assets/profile.png">
 
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:url" content="https://mismailbutt.github.io/" />
-  <meta name="twitter:title" content="Muhammad Ismail Butt | AI & Machine Learning Developer" />
-  <meta name="twitter:description" content="BS Artificial Intelligence student at UET Lahore building Python data pipelines, ML web apps, and AI security models." />
-  <meta name="twitter:image" content="https://github.io" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 
-  <style>
-    /* ===== REFINED PROFESSIONAL PALETTE (Slate Obsidian + Steel Blue/Indigo) ===== */
-    :root {
-      --bg: #0b0f19;              /* Deep executive navy-charcoal */
-      --bg-elevated: #111827;     /* Rich slate */
-      --card: #151e2e;            /* Elevated card surface */
-      --card-hover: #1c283d;      /* Subtle hover lift */
-      --border: #26334a;          /* Crisp hairline border */
-      --border-hover: #3b82f6;    /* Focused accent border */
-      
-      --text: #f1f5f9;            /* Crisp off-white (easier on eyes than pure #fff) */
-      --text-muted: #94a3b8;      /* Balanced cool gray */
-      
-      --primary: #3b82f6;         /* Executive Royal/Electric Blue */
-      --primary-hover: #2563eb;   /* Deeper hover blue */
-      --primary-soft: rgba(59, 130, 246, 0.12);
-      --secondary-accent: #60a5fa;/* Soft sky steel accent */
-      
-      --amber-soft: rgba(245, 158, 11, 0.14);
-      --amber-text: #fbbf24;
-      --radius: 14px;
-      --shadow: 0 18px 40px rgba(0, 0, 0, 0.48);
-    }
+<style>
+:root{--bg:#0a1122;--panel:#111b33;--line:#243456;--text:#e8eefc;--muted:#a3b1d1;--blue:#4d8dff;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(900px 500px at 80% -10%,#16306b 0,transparent 70%),var(--bg);min-height:100vh;color:var(--text);font:1.08rem/1.65 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.2}
+h2{font-size:1.8rem;margin-bottom:1.2rem}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+header,main,footer{max-width:960px;margin:auto;padding:1.2rem}
+nav{display:flex;flex-wrap:wrap;gap:.3rem;border-bottom:1px solid var(--line);padding-bottom:.6rem}
+nav a{text-decoration:none;color:var(--muted);padding:.4rem .9rem;border-radius:6px;transition:.2s}
+nav a:hover{color:var(--text)}
+nav a[aria-current]{background:var(--blue);color:#06102a;font-weight:600}
+section{display:none;padding:2.5rem 0}
+section.active{display:block;animation:in .45s ease}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+.hero{display:flex;gap:3rem;align-items:center;justify-content:space-between}
+.hero h1{font-size:clamp(2.1rem,6vw,3.4rem);margin-bottom:.6rem}
+.headline{color:var(--muted);font-size:1.25rem}
+.typing{color:var(--blue);font-weight:600;min-height:1.8em;margin:.8rem 0 1.4rem}
+.typing::after{content:"|";animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.photo{flex:none;width:230px;height:230px;border-radius:50%;border:4px solid var(--blue);box-shadow:0 0 50px #4d8dff55;display:grid;place-items:center;overflow:hidden;font:700 3rem Sora,sans-serif;background:var(--panel);position:relative}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:.55rem 1.1rem;border:1px solid var(--blue);border-radius:6px;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 18px #4d8dff44}
+.btn.main{background:var(--blue);color:#06102a}
+[hidden]{display:none!important}
+p+p{margin-top:1rem}
+.text{max-width:68ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:1.4rem;display:flex;flex-direction:column;gap:.8rem;transition:.25s}
+.card:hover{border-color:var(--blue);transform:translateY(-4px)}
+.card .actions{margin-top:auto}
+.note{color:var(--muted);font-size:.95rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none}
+.tags li{border:1px solid var(--line);border-radius:99px;padding:.15rem .75rem;font-size:.95rem}
+footer{color:var(--muted);font-size:.95rem;border-top:1px solid var(--line)}
+@media(max-width:700px){.hero{flex-direction:column-reverse;text-align:center;gap:1.8rem}.hero .actions{justify-content:center}.photo{width:180px;height:180px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
-      background:
-        radial-gradient(circle at 85% 5%, rgba(59, 130, 246, 0.10) 0%, transparent 45%),
-        radial-gradient(circle at 10% 85%, rgba(96, 165, 250, 0.06) 0%, transparent 45%),
-        var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    /* ===== NAVIGATION BAR ===== */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(11, 15, 25, 0.85);
-      backdrop-filter: blur(16px);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .nav-container {
-      max-width: 1080px;
-      margin: 0 auto;
-      padding: 0.95rem 1.5rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      flex-wrap: wrap;
-    }
-
-    .brand {
-      font-weight: 700;
-      font-size: 1.1rem;
-      color: var(--text);
-      letter-spacing: -0.02em;
-      cursor: pointer;
-      white-space: nowrap;
-    }
-
-    .brand span {
-      color: var(--primary);
-    }
-
-    nav {
-      display: flex;
-      gap: 0.35rem;
-      flex-wrap: wrap;
-    }
-
-    .tab-btn {
-      background: transparent;
-      border: 1px solid transparent;
-      color: var(--text-muted);
-      padding: 0.45rem 0.95rem;
-      border-radius: 999px;
-      font-size: 0.9rem;
-      font-weight: 500;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .tab-btn:hover {
-      color: var(--text);
-      background: rgba(255, 255, 255, 0.06);
-    }
-
-    .tab-btn.active {
-      color: #ffffff;
-      background: var(--primary);
-      font-weight: 600;
-      box-shadow: 0 4px 16px rgba(59, 130, 246, 0.35);
-    }
-
-    /* ===== MAIN CONTAINER & TAB TRANSITIONS ===== */
-    main {
-      max-width: 1080px;
-      width: 100%;
-      margin: 0 auto;
-      padding: 3rem 1.5rem 4.5rem;
-      flex: 1;
-    }
-
-    .tab-panel {
-      display: none;
-      animation: fadeSlide 0.3s ease forwards;
-    }
-
-    .tab-panel.active {
-      display: block;
-    }
-
-    @keyframes fadeSlide {
-      from {
-        opacity: 0;
-        transform: translateY(10px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    /* ===== HOME TAB (HERO) ===== */
-    .hero {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 3rem;
-      padding: 2rem 0;
-    }
-
-    .hero-text {
-      flex: 1;
-      min-width: 0;
-    }
-
-    .location-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      font-size: 0.82rem;
-      color: var(--secondary-accent);
-      background: var(--primary-soft);
-      border: 1px solid rgba(59, 130, 246, 0.28);
-      padding: 0.32rem 0.88rem;
-      border-radius: 999px;
-      margin-bottom: 1.1rem;
-      font-weight: 500;
-      letter-spacing: 0.01em;
-    }
-
-    /* Keeps "Muhammad Ismail Butt" strictly on ONE line */
-    .hero h1 {
-      font-size: clamp(1.55rem, 3.8vw, 2.85rem);
-      font-weight: 800;
-      line-height: 1.15;
-      letter-spacing: -0.03em;
-      margin-bottom: 0.65rem;
-      white-space: nowrap;
-      color: #ffffff;
-    }
-
-    .hero-headline {
-      font-size: 1.15rem;
-      color: var(--secondary-accent);
-      font-weight: 600;
-      margin-bottom: 0.5rem;
-      letter-spacing: -0.01em;
-    }
-
-    .typing-line {
-      font-size: 0.98rem;
-      color: var(--text);
-      font-weight: 500;
-      min-height: 1.65rem;
-      margin-bottom: 1rem;
-    }
-
-    .cursor {
-      display: inline-block;
-      width: 2px;
-      height: 1.05em;
-      background: var(--primary);
-      margin-left: 3px;
-      vertical-align: middle;
-      animation: blink 0.85s infinite;
-    }
-
-    @keyframes blink {
-      0%, 49% { opacity: 1; }
-      50%, 100% { opacity: 0; }
-    }
-
-    .hero-brief {
-      color: var(--text-muted);
-      font-size: 1rem;
-      max-width: 590px;
-      margin-bottom: 1.75rem;
-      line-height: 1.7;
-    }
-
-    .hero-actions {
-      display: flex;
-      gap: 0.85rem;
-      flex-wrap: wrap;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.5rem;
-      padding: 0.72rem 1.35rem;
-      border-radius: 10px;
-      font-size: 0.92rem;
-      font-weight: 600;
-      text-decoration: none;
-      cursor: pointer;
-      border: 1px solid transparent;
-      transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
-    }
-
-    .btn:hover {
-      transform: translateY(-2px);
-    }
-
-    .btn-primary {
-      background: var(--primary);
-      color: #ffffff;
-    }
-
-    .btn-primary:hover {
-      background: var(--primary-hover);
-      box-shadow: 0 8px 20px rgba(59, 130, 246, 0.35);
-    }
-
-    .btn-secondary {
-      background: var(--card);
-      color: var(--text);
-      border-color: var(--border);
-    }
-
-    .btn-secondary:hover {
-      border-color: var(--primary);
-      background: var(--card-hover);
-    }
-
-    .hero-photo-wrap {
-      flex-shrink: 0;
-      width: 230px;
-      height: 230px;
-      border-radius: 50%;
-      padding: 4px;
-      background: linear-gradient(135deg, var(--primary), #6366f1);
-      box-shadow: var(--shadow);
-      transition: transform 0.3s ease;
-    }
-
-    .hero-photo-wrap:hover {
-      transform: scale(1.03);
-    }
-
-    .hero-photo {
-      width: 100%;
-      height: 100%;
-      border-radius: 50%;
-      object-fit: cover;
-      display: block;
-      background: var(--card);
-    }
-
-    .photo-fallback {
-      width: 100%;
-      height: 100%;
-      border-radius: 50%;
-      background: var(--card);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      font-size: 2.4rem;
-      font-weight: 700;
-      color: var(--secondary-accent);
-    }
-
-    /* ===== SHARED SECTION & CARD STYLES ===== */
-    .section-title {
-      font-size: 1.7rem;
-      font-weight: 700;
-      margin-bottom: 0.35rem;
-      letter-spacing: -0.02em;
-      color: #ffffff;
-    }
-
-    .section-subtitle {
-      color: var(--text-muted);
-      margin-bottom: 1.75rem;
-      font-size: 0.98rem;
-    }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.6rem;
-      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .card:hover {
-      transform: translateY(-3px);
-      border-color: var(--border-hover);
-      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.34);
-    }
-
-    /* ===== ABOUT TAB ===== */
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1.5fr 1fr;
-      gap: 1.25rem;
-    }
-
-    .about-bio p {
-      color: var(--text-muted);
-      margin-bottom: 1rem;
-    }
-
-    .about-bio p:last-child {
-      margin-bottom: 0;
-    }
-
-    .edu-item {
-      border-left: 3px solid var(--primary);
-      padding-left: 1rem;
-      margin-bottom: 1.25rem;
-    }
-
-    .edu-item:last-child {
-      margin-bottom: 0;
-    }
-
-    .edu-item h3 {
-      font-size: 1.05rem;
-      margin-bottom: 0.25rem;
-      color: #ffffff;
-    }
-
-    .edu-item p {
-      font-size: 0.92rem;
-      color: var(--text-muted);
-    }
-
-    /* ===== SKILLS TAB ===== */
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.25rem;
-    }
-
-    .skill-group h3 {
-      font-size: 1.05rem;
-      margin-bottom: 0.9rem;
-      color: var(--secondary-accent);
-    }
-
-    .skill-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.55rem;
-    }
-
-    .skill-tag {
-      background: var(--bg-elevated);
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 0.42rem 0.88rem;
-      border-radius: 8px;
-      font-size: 0.87rem;
-      font-weight: 500;
-      transition: border-color 0.2s ease, background 0.2s ease, transform 0.15s ease;
-    }
-
-    .skill-tag:hover {
-      border-color: var(--primary);
-      background: var(--primary-soft);
-      transform: translateY(-2px);
-    }
-
-    /* ===== PROJECTS TAB & FILTERS ===== */
-    .filter-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.55rem;
-      margin-bottom: 1.5rem;
-    }
-
-    .filter-btn {
-      background: var(--card);
-      border: 1px solid var(--border);
-      color: var(--text-muted);
-      padding: 0.45rem 1rem;
-      border-radius: 999px;
-      font-size: 0.88rem;
-      font-weight: 500;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .filter-btn:hover {
-      color: var(--text);
-      border-color: var(--primary);
-    }
-
-    .filter-btn.active {
-      background: var(--primary);
-      border-color: var(--primary);
-      color: #ffffff;
-    }
-
-    /* ===== RESPONSIVE ===== */
-    @media (max-width: 820px) {
-      .hero {
-        flex-direction: column-reverse;
-        text-align: center;
-        gap: 2rem;
-      }
-
-      .hero-brief {
-        margin-left: auto;
-        margin-right: auto;
-      }
-
-      .hero-actions {
-        justify-content: center;
-      }
-
-      .about-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    @media (max-width: 480px) {
-      .hero h1 {
-        font-size: 1.35rem; /* Ensures full name fits on one line even on small phones */
-      }
-    }
-  </style>
+/* ===== COLOR THEME ===== */
+:root{--bg:#0c0e16;--panel:#141722;--line:#262b3b;--text:#e9ecf7;--muted:#9ba3b8;--blue:#3fd0ee}
+html{background:var(--bg)}
+body{background:radial-gradient(700px 500px at 0 35%,#10394855,transparent),radial-gradient(800px 600px at 100% 0,#2c1b4d77,transparent),var(--bg);background-attachment:fixed}
+.photo{box-shadow:0 0 60px #3fd0ee33,0 0 100px #c274f033}
+.btn:hover{box-shadow:0 6px 18px #3fd0ee33}
+</style>
 </head>
 <body>
-  <!-- Paste your existing <header>, <main>, <footer>, and <script> below -->
+
+<!-- ===== TOP MENU (tab names) ===== -->
+  <header>
+  <nav aria-label="Sections">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <!-- ===== HOME TAB: name, headline, photo ===== -->
+  <section id="home">
+    <div class="hero">
+      <div>
+        <h1>Muhammad Ismail Butt</h1>
+        <p class="headline">Aspiring AI/ML Engineer | Python, Data Pipelines and Machine Learning</p>
+        <p class="typing" id="typing"></p>
+        <div class="actions">
+          <a class="btn main" href="#projects">View projects</a>
+          <a class="btn" id="resume" href="assets/resume.pdf" download hidden>Download resume</a>
+        </div>
+      </div>
+      <div class="photo">MIB<img src="assets/profile.png" alt="Muhammad Ismail Butt" onerror="this.remove()"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT TAB: your bio ===== -->
+  <section id="about">
+    <h2>About me</h2>
+    <div class="text">
+      <p>I am a third-semester BS Artificial Intelligence student at the University of Engineering and Technology (UET) Lahore. I enjoy turning data into useful applications, from collecting and cleaning it to building machine learning models and putting them online.</p>
+      <p>I am continuing to strengthen my skills in Python, machine learning and software development by building real projects.</p>
+      <p class="note">Lahore, Pakistan</p>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS TAB: add or remove <li> items ===== -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="grid">
+      <div class="card"><h3>Languages</h3><ul class="tags"><li>Python</li><li>C++</li></ul></div>
+      <div class="card"><h3>Data and machine learning</h3><ul class="tags"><li>NumPy</li><li>pandas</li><li>scikit-learn</li><li>PyTorch</li></ul></div>
+      <div class="card"><h3>Validation and tools</h3><ul class="tags"><li>Pydantic</li><li>Git</li><li>GitHub</li></ul></div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS TAB: each <article> is one project ===== -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Pakistan Weather and Air Quality: ETL + EDA Pipeline</h3>
+        <p>Analysis of hourly data from five Pakistani cities (2024–2025), with a dashboard for trends, city comparison, weather vs air quality and data quality checks.</p>
+        <ul class="tags"><li>Python</li><li>pandas</li><li>Pydantic</li><li>Open-Meteo API</li><li>Vercel</li></ul>
+        <p class="note">University project for the Programming for AI course.</p>
+        <div class="actions">
+          <a class="btn main" href="https://pakistan-weather-etl-eda-zr8f.vercel.app/" target="_blank" rel="noopener">Live demo</a>
+          <a class="btn" href="https://github.com/mismailbutt/pakistan-weather-etl-eda" target="_blank" rel="noopener">GitHub repository</a>
+        </div>
+      </article>
+      <article class="card">
+        <h3>Maternal Health Risk Checker</h3>
+        <p>A machine learning screening tool that estimates maternal health risk from age, blood pressure, blood sugar, body temperature and heart rate. It does not replace a doctor.</p>
+        <ul class="tags"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>joblib</li><li>Vercel</li></ul>
+        <p class="note">University project for the Programming for AI course.</p>
+        <div class="actions">
+          <a class="btn main" href="https://maternal-health-risk-prediction.vercel.app/" target="_blank" rel="noopener">Live demo</a>
+          <a class="btn" href="https://github.com/mismailbutt/maternal-health-risk-prediction" target="_blank" rel="noopener">GitHub repository</a>
+        </div>
+      </article>
+      <!-- To add a third project: copy one <article> ... </article> block and paste it here -->
+    </div>
+  </section>
+
+  <!-- ===== CONTACT TAB: buttons ===== -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p class="text" style="margin-bottom:1.4rem">I am open to learning opportunities and happy to talk about my projects.</p>
+    <div class="actions">
+      <a class="btn main" id="email" hidden>Email me</a>
+      <a class="btn" id="linkedin" target="_blank" rel="noopener" hidden>LinkedIn</a>
+      <a class="btn" href="https://wa.me/923261298633" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn" href="https://github.com/mismailbutt" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+</main>
+
+<!-- ===== FOOTER: bottom line ===== -->
+  <footer>© 2026 Muhammad Ismail Butt</footer>
+
+<script>
+// ===== ADD YOUR LINKEDIN (type between the quotes) =====
+const EMAIL = "ismailbuttuet@gmail.com";
+const LINKEDIN = "";  // example: "https://www.linkedin.com/in/your-name"
+// ====================================================
+
+const $ = id => document.getElementById(id);
+if (EMAIL) { $("email").href = "mailto:" + EMAIL; $("email").hidden = false; }
+if (LINKEDIN) { $("linkedin").href = LINKEDIN; $("linkedin").hidden = false; }
+
+// Resume button appears only after assets/resume.pdf is uploaded
+fetch("assets/resume.pdf", { method: "HEAD" })
+  .then(r => { if (r.ok) $("resume").hidden = false; })
+  .catch(() => {});
+
+// Tabs
+const sections = [...document.querySelectorAll("section")];
+const links = [...document.querySelectorAll("nav a")];
+function showTab() {
+  const id = sections.some(s => "#" + s.id === location.hash) ? location.hash.slice(1) : "home";
+  sections.forEach(s => s.classList.toggle("active", s.id === id));
+  links.forEach(a => a.hash === "#" + id ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  window.scrollTo(0, 0);
+}
+addEventListener("hashchange", showTab);
+showTab();
+
+// Typing animation
+const phrases = ["BS Artificial Intelligence Student", "Exploring Machine Learning", "Learning by Building"];
+if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  $("typing").textContent = phrases[0];
+} else {
+  let p = 0, n = 0, step = 1;
+  (function type() {
+    n += step;
+    $("typing").textContent = phrases[p].slice(0, n);
+    let wait = step > 0 ? 70 : 35;
+    if (n === phrases[p].length) { step = -1; wait = 1500; }
+    else if (n === 0) { step = 1; p = (p + 1) % phrases.length; }
+    setTimeout(type, wait);
+  })();
+}
+</script>
+</body>
+</html>
