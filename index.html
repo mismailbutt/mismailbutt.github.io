@@ -11,11 +11,11 @@
 <meta property="og:url" content="https://mismailbutt.github.io/">
 <meta property="og:title" content="Muhammad Ismail Butt | Aspiring AI/ML Engineer">
 <meta property="og:description" content="Python, data pipelines and machine learning projects.">
-<meta property="og:image" content="https://mismailbutt.github.io/assets/profile.png">
+<meta property="og:image" content="https://mismailbutt.github.io/profile.png">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Muhammad Ismail Butt | Aspiring AI/ML Engineer">
 <meta name="twitter:description" content="Python, data pipelines and machine learning projects.">
-<meta name="twitter:image" content="https://mismailbutt.github.io/assets/profile.png">
+<meta name="twitter:image" content="https://mismailbutt.github.io/profile.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
@@ -93,10 +93,10 @@ body{background:radial-gradient(700px 500px at 0 35%,#10394855,transparent),radi
         <p class="typing" id="typing"></p>
         <div class="actions">
           <a class="btn main" href="#projects">View projects</a>
-          <a class="btn" id="resume" href="assets/resume.pdf" download hidden>Download resume</a>
+          <a class="btn" id="resume" href="resume.pdf" download hidden>Download resume</a>
         </div>
       </div>
-      <div class="photo">MIB<img src="assets/profile.png" alt="Muhammad Ismail Butt" onerror="this.remove()"></div>
+      <div class="photo">MIB<img src="profile.png" alt="Muhammad Ismail Butt" onerror="this.remove()"></div>
     </div>
   </section>
 
@@ -174,8 +174,8 @@ const $ = id => document.getElementById(id);
 if (EMAIL) { $("email").href = "mailto:" + EMAIL; $("email").hidden = false; }
 if (LINKEDIN) { $("linkedin").href = LINKEDIN; $("linkedin").hidden = false; }
 
-// Resume button appears only after assets/resume.pdf is uploaded
-fetch("assets/resume.pdf", { method: "HEAD" })
+// Resume button appears only after resume.pdf is uploaded
+fetch("resume.pdf", { method: "HEAD" })
   .then(r => { if (r.ok) $("resume").hidden = false; })
   .catch(() => {});
 
